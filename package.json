@@ -1,0 +1,6 @@
+{
+  "name": "gulfwide-data-health-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static demo page. No build step."
+}
